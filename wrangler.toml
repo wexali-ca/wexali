@@ -1,0 +1,23 @@
+name = "wexali"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+[[rules]]
+type = "Text"
+globs = ["**/*.html"]
+fallthrough = true
+
+# Public values only. The anon key is safe in browsers and protected by row level security.
+[vars]
+SITE_URL = "https://mywexali.com"
+SB_URL = "https://smchelhbbdixxolitcef.supabase.co"
+SB_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNtY2hlbGhiYmRpeHhvbGl0Y2VmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE4MzQwODUsImV4cCI6MjEwNzQxMDA4NX0.yl0dl3775abpSak5DttPZWW5ejs6gLVOw_M8pakwwCc"
+
+# Staging copy: same code on its own address, for testing before release.
+[env.staging]
+name = "wexali-staging"
+
+[env.staging.vars]
+SITE_URL = "https://wexali-staging.roximerrick0.workers.dev"
+SB_URL = "https://smchelhbbdixxolitcef.supabase.co"
+SB_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNtY2hlbGhiYmRpeHhvbGl0Y2VmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE4MzQwODUsImV4cCI6MjEwNzQxMDA4NX0.yl0dl3775abpSak5DttPZWW5ejs6gLVOw_M8pakwwCc"

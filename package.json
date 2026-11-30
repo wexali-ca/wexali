@@ -1,0 +1,16 @@
+{
+  "name": "wexali",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "check": "node --check src/worker.js",
+    "deploy:staging": "wrangler deploy --env staging",
+    "deploy:prod": "wrangler deploy",
+    "test": "node --test tests/"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0",
+    "@supabase/supabase-js": "2.45.4"
+  }
+}
