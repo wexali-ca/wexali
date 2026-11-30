@@ -7,6 +7,10 @@ type = "Text"
 globs = ["**/*.html"]
 fallthrough = true
 
+# Workers AI binding for the Copilot.
+[ai]
+binding = "AI"
+
 # Public values only. The anon key is safe in browsers and protected by row level security.
 [vars]
 SITE_URL = "https://mywexali.com"
@@ -16,6 +20,9 @@ SB_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6I
 # Staging copy: same code on its own address, for testing before release.
 [env.staging]
 name = "wexali-staging"
+
+[env.staging.ai]
+binding = "AI"
 
 [env.staging.vars]
 SITE_URL = "https://wexali-staging.roximerrick0.workers.dev"
