@@ -1,6 +1,7 @@
 # Setup, step by step
 
 ## 1. Put the code on GitHub
+The two workflow files `ci.yml` and `deploy.yml` must live in `.github/workflows/`. To move one: open it on GitHub, click the pencil, click in the file name box, press Home, type `.github/workflows/` before the name, then Commit changes.
 1. Create a private repository named `wexali` on GitHub.
 2. Upload every file from this folder (or run `git init`, `git add .`, `git commit`, then push to the new repository).
 3. In the repository, go to Settings, then Branches, and protect `main`: require a pull request and require the CI check to pass.

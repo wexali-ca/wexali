@@ -4,10 +4,10 @@
   "type": "module",
   "scripts": {
     "dev": "wrangler dev",
-    "check": "node --check src/worker.js",
+    "check": "node --check worker.js",
     "deploy:staging": "wrangler deploy --env staging",
     "deploy:prod": "wrangler deploy",
-    "test": "node --test tests/"
+    "test": "node --test"
   },
   "devDependencies": {
     "wrangler": "^4.0.0",

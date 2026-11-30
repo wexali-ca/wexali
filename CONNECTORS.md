@@ -20,7 +20,7 @@ Connectors let WEXALI talk to outside tools without any key ever reaching a brow
 ## Adding a new connector
 1. Add a row to `wex_connectors` (provider, label, category).
 2. Add its test to the `run` function in the `wex-connector` Edge Function.
-3. Add its card text to `CONN` in `src/page.html`.
+3. Add its card text to `CONN` in `page.html`.
 
 ## Self build readiness
 The Connectors tab shows a checklist. When GitHub, Cloudflare and Claude are connected, WEXALI can prepare changes for your approval. Releases always wait for your approval in GitHub.
